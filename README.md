@@ -4,7 +4,7 @@ Combine plots and images into one figure for your paper, thesis or slides, direc
 
 There is nothing to install and no account to create. Your images stay on your computer.
 
-**Open the app:** https://mukkelian.github.io/figure-collage-maker/
+**Open the app:** https://figcollagemaker.github.io/
 
 ## What it can do
 
